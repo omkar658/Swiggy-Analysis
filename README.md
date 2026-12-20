@@ -63,7 +63,7 @@ The project uses food delivery business data containing the following tables:
 
 ## 📸 Dashboard Preview
 
-
+https://github.com/omkar658/Swiggy-Analysis/blob/main/Swiggy%20Business%20Performance%20Analytics%20Dashboard.png
 
 ## 👨‍💻 Project Purpose
 This project demonstrates practical skills in SQL-based business analysis, data transformation, KPI development, and interactive dashboard creation using Power BI.
